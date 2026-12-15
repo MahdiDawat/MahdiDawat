@@ -3,7 +3,7 @@
   💻 Software Developer
 </h3>
 
-<p align="center">
+<p align="left">
   <img src="https://komarev.com/ghpvc/?username=MahdiDawat&label=Profile%20Views&color=brightgreen&style=plastic&abbreviated=true" alt="Profile Views" />
 </p>
 
@@ -15,7 +15,7 @@
 </picture>
 
 ## 🛠️ Languages & Tools
-<p align="center">
+<p align="left">
   <img src="https://skillicons.dev/icons?i=python,django,unity,godot,linux" />
 </p>
 
