@@ -1,9 +1,7 @@
 <h1 align="left">👋 Hey, I'm Dawat!</h1>
-<i>
   <h3 align="left"></h3>
-  💻 Software Developer
+  | 💻 Software Developer
   </h3>
-</i>
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=MahdiDawat&label=Profile%20Views&color=brightgreen&style=plastic&abbreviated=true" alt="Profile Views" />
