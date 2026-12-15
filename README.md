@@ -2,11 +2,12 @@
 <h3 align="left">
   💻 Software Developer
 </h3>
-<a href="https://www.linkedin.com/in/mahdi-eshagh-davatgar/">
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mahdi-eshagh-davatgar/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-</p>
-<p align="center">
+  <img src="https://img.shields.io/badge/Red_Dead_Redemption_2-8B4513?style=for-the-badge" />
   <img src="https://komarev.com/ghpvc/?username=MahdiDawat&label=Profile%20Views&color=brightgreen&style=plastic&abbreviated=true" alt="Profile Views" />
 </p>
 
