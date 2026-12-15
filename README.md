@@ -1,5 +1,5 @@
 <h1 align="left">👋 Hey, I'm Dawat!</h1>
-  <h3 align="left"></h3>
+  <h3 align="left">
   | 💻 Software Developer
   </h3>
 
