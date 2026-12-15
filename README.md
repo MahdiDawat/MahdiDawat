@@ -5,7 +5,7 @@
 
 ## 🛠️ Languages & Tools
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cs,js,html,css,unity,godot,git,github,vscode,linux" />
+  <img src="https://skillicons.dev/icons?i=python,django,unity,godot,linux" />
 </p>
 
 ## 🎧Spotify:
